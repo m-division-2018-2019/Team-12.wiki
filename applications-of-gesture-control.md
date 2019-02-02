@@ -2,6 +2,7 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3OGN37nPLYQ6bWPo4A_yjRSuKKiFUN5YMSEo4xf8qpZ6nT80RrQ)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCIRYf0ANf34HA9zhZeyqQxlJNjaPLq4BPe_TuzqTXDcXHl7Y)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJBhuKhcEOS1lzPnlKtwt1au-JyFq8k46xWAi7u6_vKu8aN5Yj)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSYcIDsRHpF9W9KOFgER3Ni8DmfaKNQADhWSyxJdZpGM1KAYVG)
 ## Introduction 
 A gesture controlled robot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the robot. A transmitting device is used in your hand which contains RF Transmitter and accelero-meter. This will transmit command to robot so that it can do the required task like moving forward, reverse, turning left, turning right and stop. All these tasks will be performed by using hand gesture.
+Direct control via hand posture and head gesture is immediate, but limited in the number of choices. The researchers use special gloves or headsets with micro controllers to detect these gestures. As the technology moves on, body gesture and finger point movement are introduced to the gesture controls.
 ### GESTURE CONTROLLED LOCK
 ![](https://hackster.imgix.net/uploads/attachments/370478/ffvml5jj8uh22pt_medium_YnRYiuICV8.jpg?auto=compress%2Cformat&w=400&h=300&fit=min)
 
