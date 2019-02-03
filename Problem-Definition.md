@@ -16,6 +16,11 @@ SONALI
 
 ### Kaushik Sir
 
+## NEED STATEMENT
+
+
+
+
 |Sl no.|Questions such as|This question helps the designers to|
 |------|-----------------|------------------------------------|
 |1|||
@@ -24,4 +29,27 @@ SONALI
 |4|||
 |5|||
 |6|||
+
+## Basic information through basic survey and customer interaction 
+
+|Sl no.|Observations from Lit. Survey|Requirements|
+|------|-----------------------------|------------|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+
+## 1.1  The clients objectives
+
+### Step 1: Prepare a list of design objectives
+|Sl no.|Objectives|
+|------|----------|
+|1|||
+|2|||
+|3|||
+|4|||
+|5|||
+
+
 
