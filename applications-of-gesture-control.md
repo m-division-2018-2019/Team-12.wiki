@@ -74,7 +74,7 @@ Direct control via hand posture and head gesture is immediate, but limited in th
 
 
 ## gesture control smartwatch
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwie396TyJ_gAhVBinAKHeiEAwIQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3D%252Furl%253Fsa%253Di%2526source%253Dimages%2526cd%253D%2526ved%253D2ahUKEwjtx475x5_gAhXFMY8KHcmYDzsQjRx6BAgBEAU%2526url%253Dhttps%25253A%25252F%25252Fwww.geeky-gadgets.com%25252Faria-add-on-enables-gesture-control-for-your-smartwatch-25-05-2015%25252F%2526psig%253DAOvVaw0iflFYRPeAAeESTucz6lfg%2526ust%253D1549283079366356%26psig%3DAOvVaw0iflFYRPeAAeESTucz6lfg%26ust%3D1549283079366356&psig=AOvVaw0iflFYRPeAAeESTucz6lfg&ust=1549283079366356)
+![](https://i.ytimg.com/vi/J_hSylzBFa4/hqdefault.jpg)
 
 |sl no.|applications|electrical components|mechanical components|principle|objectives|constraint|links|
 |------|------------|---------------------|---------------------|---------|----------|-----------|-----|
@@ -83,7 +83,7 @@ Direct control via hand posture and head gesture is immediate, but limited in th
 ***
 
 ## gesture control wheelchair
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjHl-S7laDgAhVLf30KHRWVBIIQjRx6BAgBEAU&url=https%3A%2F%2Fgiphy.com%2Fgifs%2Fwheelchair-9TvGnIecBCSJy&psig=AOvVaw1an1cwsJ7F0sWHl6ndBAz1&ust=1549304014362706)
+http://contest.techbriefs.com/images/stories/entries/2012/20120701114849_newillustration.JPG
 
 |sl no.|applications|electrical components|mechanical components|principle|objectives|constraint|links|
 |------|------------|---------------------|---------------------|---------|----------|-----------|-----|
