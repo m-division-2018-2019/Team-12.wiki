@@ -51,5 +51,29 @@ SONALI
 |4|||
 |5|||
 
+## 1.2 Prioritized identified design Objectives
+
+### Priority Pair-wise Comparison Chart(PCC)
+
+|Sl no.|Objectives|=========|========|=======|=======|
+|------|----------|---------|--------|-------|-------|
+|1||||||
+|2||||||
+|3||||||
+|4||||||
+|5||||||
+
+## rank of objective 
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
 
 
