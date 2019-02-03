@@ -64,7 +64,7 @@ Direct control via hand posture and head gesture is immediate, but limited in th
 ***
 
 ### GESTURE CONTROLLED MOUSE 
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi568aRqZ_gAhXTZCsKHc2hBq8QjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Ftechonomy.com%252F2013%252F07%252Fcould-leap-motion-gesture-control-mean-the-end-of-the-mouse%252F%26psig%3DAOvVaw12Ra6muHpoE0ApH_JrbEKD%26ust%3D1549274914335625&psig=AOvVaw12Ra6muHpoE0ApH_JrbEKD&ust=1549274914335625)
+![](https://i.ytimg.com/vi/15jgL83VlIQ/maxresdefault.jpg)
 
 |sl no.|applications|electrical components|mechanical components|principle|objectives|constraints|links|
 |------|------------|---------------------|---------------------|---------|----------|-----------|-----|
