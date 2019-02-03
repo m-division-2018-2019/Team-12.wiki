@@ -83,7 +83,7 @@ Direct control via hand posture and head gesture is immediate, but limited in th
 ***
 
 ## gesture control wheelchair
-http://contest.techbriefs.com/images/stories/entries/2012/20120701114849_newillustration.JPG
+![](https://www.engineersgarage.com/sites/default/files/wysiwyg_imageupload/4214/A-Typical-Image-Gesture-Recognition-Technology-Controlled-Wheelchair.jpg)
 
 |sl no.|applications|electrical components|mechanical components|principle|objectives|constraint|links|
 |------|------------|---------------------|---------------------|---------|----------|-----------|-----|
