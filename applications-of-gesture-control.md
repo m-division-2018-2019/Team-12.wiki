@@ -1,4 +1,4 @@
-# Applications of gesture control
+# PERTINANT INFORMATION
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3OGN37nPLYQ6bWPo4A_yjRSuKKiFUN5YMSEo4xf8qpZ6nT80RrQ)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCIRYf0ANf34HA9zhZeyqQxlJNjaPLq4BPe_TuzqTXDcXHl7Y)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJBhuKhcEOS1lzPnlKtwt1au-JyFq8k46xWAi7u6_vKu8aN5Yj)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSYcIDsRHpF9W9KOFgER3Ni8DmfaKNQADhWSyxJdZpGM1KAYVG)
 
 ***
