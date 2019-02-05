@@ -2,24 +2,16 @@
 
 SUSHEEL
 
-SRIDAVI
+SRIDEVI
 
 LAXMI
 
 SONALI
 
 ## Client:
-
-### Kaushik Sir
-
-## User:
-
-### Kaushik Sir
+ Kaushik Sir
 
 ## NEED STATEMENT
-
-
-
 
 |Sl no.|Questions such as|This question helps the designers to|
 |------|-----------------|------------------------------------|
