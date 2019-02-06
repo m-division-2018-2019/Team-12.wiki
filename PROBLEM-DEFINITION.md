@@ -12,38 +12,38 @@ SONALI
  Kaushik Sir
 
 ## NEED STATEMENT:
-### "Gesture based robotics is slowly gaining its momentum in industrial application. A science museum is interested in showcasing this new trend.We are trying to develop a prototype of gesture controlled missile launcher"
+### "Gesture based robotics is slowly gaining its momentum in industrial application.We are trying to develop a prototype of gesture controlled missile launcher"
 
 |Sl no.|Questions such as|This question helps the designers to|
 |------|-----------------|------------------------------------|
 |1|Whether the machine detects the user's gesture?|objective|
 |2|How much minimum distance the bot should be able to travel?|objective|
-|3|Whether the bot is non explosive and fireproof (to safeguard itself from enemy attack)?|objective|
+|3|Whether the bot is non explosive and non breakable (to safeguard itself from enemy attack)?|objective|
 |4|How many bullets it should carry or able to carry at a time?|objective|
 |5|Within what time it should sense the gestures of the user|objective|
-|6|How much time it should take to detect the gesture of user?|objective|
-|7|Whether the machine is non-breakable(stronger enough)?|objective|
-|8|Is there any environmental effect (weather,climate,season,etc) on the bot? |constraint|
-|9|What is the estimated cost for manufacturing the bot?|constraint|
-|10|Whether the machine travels both on rough, smooth and sandy surfaces?|constraint|
-|11|Whether it should climb inclinations?|constraint|
-|12|Whether the machine is water proof?|constraint|
+|6|What should be the battery potential of the bot according client's affordability|objective|
+|7|Is there any environmental effect (weather,climate,season,etc) on the bot? |constraint|
+|8|What is the estimated cost for manufacturing the bot?|constraint|
+|9|Whether the machine travels both on rough, smooth and sandy surfaces?|constraint|
+|10|Whether it should climb inclinations?|constraint|
+|11|What must be the size and weight of the machine?|constraint|
 |12|How much distance the bot should travel to hit the target?|function|
 |13|How much load the bot should be able to carry?|function|
 |14|How much distance it will travel for a minute?|function|
 |15|whether the bot should beep once it find obstacle and target?|function|
-|16|Whether the machine is self propelled(requires no agency for its action of hitting)?|function|
+|16|Within what time should the bot launch and hit the target?|function|
 
 
 ## Basic information through basic survey and customer interaction 
 
 |Sl no.|Observations from Lit. Survey|Requirements|
 |------|-----------------------------|------------|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
+|1|Based on the height and weight for durability and easily moved from one place to another|The robot should not exceed 3 feet and 3 kg|
+|2|Based on the affordability of client and designers|The robot should not cost more than 4000Rs|
+|3|According to the user's requirements|The bot should be able to load minimum 4 bullets |
+|4|By the opinion of designers|The gesture controlled missile launcher should be non-breakable and also non-explosive|
+|5|For the complete use of precious time of the user|The gesture tanker should sense the gestures within 1 min|
+|6|After the survey about gesture control robot as required by the client|The bot should launch and hit the target within 2 min|
 
 ## 1.1  The clients objectives
 
@@ -51,22 +51,23 @@ SONALI
 |Sl no.|Objectives|
 |------|----------|
 |1|The bot should detect the user gestures |
-|2|The bot must be non-explosive and fireproof|
+|2|The bot must be non-explosive and non-breakable|
 |3|The bot should climb inclinations|
 |4|The bot must be strong enough to hold the load|
 |5|It should travel a minimum distance of 10 meters|
+|6|The bot should have minimum initial cost and low maintenance cost|
 
 ## 1.2 Prioritized identified design Objectives
 
 ### Priority Pair-wise Comparison Chart(PCC)
 
-|Sl no.|Objectives|=========|========|=======|=======|
-|------|----------|---------|--------|-------|-------|
-|1||||||
-|2||||||
-|3||||||
-|4||||||
-|5||||||
+|Sl no.|Objectives|non breakable,non explosive|detect gesture and react to the gesture|maximum distance traveled|affordable|speed of the machine|Score|
+|------|----------|---------------------------|---------------------------------------|------------------------------------------|----------|---------------------|-----|
+|1|non breakable,non explosive|||||
+|2|detect gesture and react to the gesture|||||
+|3|maximum distance traveled|||||
+|4|affordable|||||
+|5|speed of the machine|||||
 
 ## rank of objective 
 
