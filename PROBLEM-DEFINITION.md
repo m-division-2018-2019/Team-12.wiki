@@ -11,16 +11,21 @@ SONALI
 ## Client:
  Kaushik Sir
 
-## NEED STATEMENT
+## NEED STATEMENT:
+# "Gesture based robotics is slowly gaining its momentum in industrial application. A science museum is interested in showcasing this new trend."
 
 |Sl no.|Questions such as|This question helps the designers to|
 |------|-----------------|------------------------------------|
-|1|||
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
+|1|How much minimum distance the bot should be able to travel?|objective|
+|2|Whether the bot is non explosive and fireproof (to safeguard itself from enemy attack)?|objective|
+|3|How many bullets it should carry or able to carry at a time?|objective|
+|4|whether the bot should beef once it find obstacle and target?|objective|
+|5|Is there any environmental effect (weather,climate,season,etc) on the bot? |constraint|
+|6|What is the estimated cost for manufacturing the bot?|constraint|
+|7|Whether the machine travels both on rough and smooth surfaces?|constraint|
+|8|How much distance the bot should travel to hit the target?|function|
+|9|How much load the bot should be able to carry?|function|
+|10|How much distance it will travel for a minute?|function|
 
 ## Basic information through basic survey and customer interaction 
 
