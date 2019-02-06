@@ -63,11 +63,11 @@ SONALI
 
 |Sl no.|Objectives|non breakable,non explosive|detect gesture and react to the gesture|maximum distance traveled|affordable|speed of the machine|Score|
 |------|----------|---------------------------|---------------------------------------|------------------------------------------|----------|---------------------|-----|
-|1|non breakable,non explosive|||||
-|2|detect gesture and react to the gesture|||||
-|3|maximum distance traveled|||||
-|4|affordable|||||
-|5|speed of the machine|||||
+|1|non breakable,non explosive|******|1|0|1|1|3|
+|2|detect gesture and react to the gesture|1|******|1|1|1|4|
+|3|maximum distance traveled|0|0|******|1|1|2|
+|4|affordable|0|0|0|******|1|1|
+|5|speed of the machine|0|0|1|1|*******|2|
 
 ## rank of objective 
 
