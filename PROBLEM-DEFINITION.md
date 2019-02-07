@@ -47,8 +47,8 @@ SONALI
 |Sl no.|Objectives|
 |------|----------|
 |1|The bot should detect the user gestures |
-|2|The bot must be self defensive and strong enough|
-|3|The bot should withstand vibrations|
+|2|The bot must be self defensive and strong enough to withstand vibrations|
+|3|The bot should bulky so that it can protect itself from the enemy attack|
 |4|The bot must be strong enough to hold the load|
 |6|The bot should have minimum initial cost and low maintenance cost|
 
@@ -56,21 +56,21 @@ SONALI
 
 ### Priority Pair-wise Comparison Chart(PCC)
 
-|Sl no.|Objectives|non breakable,non explosive|detect gesture and react to the gesture|maximum distance traveled|affordable|speed of the machine|Score|
-|------|----------|---------------------------|---------------------------------------|------------------------------------------|----------|---------------------|-----|
-|1|non breakable,non explosive|******|1|0|1|1|3|
-|2|detect gesture and react to the gesture|1|******|1|1|1|4|
-|3|maximum distance traveled|0|0|******|1|1|2|
+|Sl no.|Objectives|self defensive and strong|detect gesture and move accordingly|bulky|affordable|hit the target|Score|
+|------|----------|-------------------------|-----------------------------------|-----|----------|--------------|-----|
+|1|self defensive and strong|******|1|0|1|1|3|
+|2|detect gesture and move accordingly|1|******|1|1|1|4|
+|3|bulky|0|0|******|1|1|2|
 |4|affordable|0|0|0|******|1|1|
-|5|speed of the machine|0|0|1|1|*******|2|
+|5|hit the target|0|1|1|1|*******|2|
 
 ## rank of objective 
 
-1.Bot should be able to detect gesture of user and reflect for it.
+1.Bot should be able to detect gesture of user and move accordingly
 
-2..Bot should be non-breakable, non-explosive.
+2..Bot should be self defensive and strong enough to withstand vibrations
 
-3.The speed of the bot and maximum distance traveled by it. 
+3.The bot should be able to hit the target. 
 
 4.affordability.
 
