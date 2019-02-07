@@ -54,7 +54,7 @@ SONALI
 |2|The bot must be non-explosive and non-breakable|
 |3|The bot should climb inclinations|
 |4|The bot must be strong enough to hold the load|
-|5|It should travel a minimum distance of 10 meters|
+|5|It should travel a minimum distance of 4 to 5 meters|
 |6|The bot should have minimum initial cost and low maintenance cost|
 
 ## 1.2 Prioritized identified design Objectives
@@ -102,7 +102,7 @@ The bot should travel a minimum distance of 10 meters and also it should have a 
 
 ## Problem definition version 1.2   
 Design a bot which will work on the principle of gesture detection and reflecting to it. 
-The hot must be non-explosive and non-breakable.the bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered. 
+The bot must be non-explosive and non-breakable.the bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered. 
 The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost. 
 The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
 
@@ -111,7 +111,7 @@ The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft
 ## Problem Definition Version 1.3
 
 Design a bot which will work on the principle of gesture detection and reflecting to it.
-The hot must be non-explosive and non-breakable.
+The bot must be non-explosive and non-breakable.
 The bot should climb up and down the inclinations ,it should also be strong enough to hold  OR carry the load offered.
 The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost.
 The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
