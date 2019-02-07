@@ -39,7 +39,7 @@ SONALI
 |3|According to the user's requirements|The bot should be able to hit the target very hardly|
 |4|By the opinion of designers|The gesture controlled missile launcher should be self defensive and non-explosive|
 |5|For the complete use of precious time of the user|The gesture tanker should sense the gestures within 30 seconds|
-|6|After the survey about gesture control robot as required by the client|The bot should launch and hit the target within 1 min|
+|6|After the survey about gesture control robot as required by the client|The bot should hit the target within 30 seconds|
 
 ## 1.1  The clients objectives
 
@@ -77,7 +77,7 @@ SONALI
 
 ## Problem Definition version 1.1 
                 
-Design and build a prototype of gesture controlled missile launcher that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it 
+Design and build a prototype of gesture controlled war bot that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it 
 ***
 
 ## 1.3 Identify the constraints
@@ -92,13 +92,13 @@ Design and build a prototype of gesture controlled missile launcher that is self
 
 ## Problem definition version 1.2   
 
-Design and build a prototype of gesture controlled missile launcher that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000
+Design and build a prototype of gesture controlled war bot that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000
 
 ***
 
 ## Problem Definition Version 1.3
 
-Design and build a prototype of gesture controlled missile launcher that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000.The bot should be able to launch and hit the target with maximum force and also must beep once it hits the target
+Design and build a prototype of gesture controlled war bot that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000.The bot should be able to launch and hit the target with maximum force and also must beep once before  hits the target.
 
 
 
