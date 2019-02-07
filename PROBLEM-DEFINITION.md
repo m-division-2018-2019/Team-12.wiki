@@ -44,32 +44,36 @@ SONALI
 |Sl no.|Objectives|
 |------|----------|
 |1|The bot should detect the user gestures |
-|2|The bot must be self defensive and strong enough to withstand vibrations|
-|3|The bot should bulky so that it can protect itself from the enemy attack|
-|4|The bot should hit the target within least time|
-|6|The bot should have minimum initial cost and low maintenance cost|
+|2|The bot must be self defensive and strong enough to withstand other's attack|
+|3|The bot should bulky and strong enough to withstand other's attack|
+|4|The bot should move faster|
+|6|The bot should be able to damage other bots|
+|7| The bot should look aggressive
 
-## 1.2 Prioritized identified design Objectives
+## 1.2 Prioritized identified design Objective
 
 ### Priority Pair-wise Comparison Chart(PCC)
 
-|Sl no.|Objectives|self defensive and strong|detect gesture and move accordingly|bulky|affordable|hit the target|Score|
-|------|----------|-------------------------|-----------------------------------|-----|----------|--------------|-----|
-|1|self defensive and strong|******|1|0|1|1|3|
-|2|detect gesture and move accordingly|1|******|1|1|1|4|
-|3|bulky|0|0|******|1|1|2|
-|4|affordable|0|0|0|******|1|1|
-|5|hit the target|0|1|1|1|*******|2|
+|Sl no.|Objectives|self defensive and strong|detect gesture and move accordingly|Move faster|look aggressive|able to damage other bots|Score|
+|------|----------|-------------------------|-----------------------------------|-----------|---------------|-------------------------|-----|
+|1|Self defensive and strong|******|1|0|1|1|3|
+|2|Detect gesture and move accordingly|1|******|1|1|1|1|
+|3|Move faster|0|0|******|1|1|4|
+|4|Look aggressive|0|0|0|******|1|5|
+|5|Able to damage other bots|0|1|1|1|*******|2|
+
 
 ## rank of objective 
 
-1.Bot should be able to detect gesture of user and move accordingly
+1.Bot should be able to detect gesture of user and move accordingly.
 
-2..Bot should be self defensive and strong enough to withstand vibrations
+2.Bot should be able to damage other bots.
 
-3.The bot should be able to hit the target. 
+3.The bot should be self defensive and strong. 
 
-4.affordability.
+4.The bot should move fast .
+
+5. The bot should look aggressive.
 
 
 ## Problem Definition version 1.1 
