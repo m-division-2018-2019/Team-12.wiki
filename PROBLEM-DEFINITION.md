@@ -12,14 +12,14 @@ SONALI
  Kaushik Sir
 
 ## NEED STATEMENT:
-### "Gesture based robotics is slowly gaining its momentum in industrial application.We are trying to develop a prototype of gesture controlled missile launcher"
+### "Gesture based robotics is slowly gaining its momentum in industrial application.A science museum is interested in showcasing this trend.We are trying to develop a prototype of gesture controlled missile launcher"
 
 |Sl no.|Questions such as|This question helps the designers to|
 |------|-----------------|------------------------------------|
 |1|Whether the machine detects the user's gesture?|objective|
 |2|Whether the bot is self defensive and non breakable (to safeguard itself from enemy attack)?|objective|
 |3|Within what time it should sense the gestures of the user|objective|
-|4|What should be the battery potential of the bot according client's affordability|objective|
+|4|What should be the battery potential of the bot according client's affordability|constraint|
 |5|What the robot should use to hit the target|objective| 
 |6|Will the bot withstand vibrations and enemy attack? |constraint|
 |7|What is the estimated cost for manufacturing the bot?|constraint|
@@ -77,42 +77,28 @@ SONALI
 
 ## Problem Definition version 1.1 
                 
-Design a bot which will work on the principle of gesture detection and reflecting to it.
-The bot must be non-explosive and non-breakable.
-The bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered.
-The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost.
-
+Design and build a prototype of gesture controlled missile launcher that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it 
 ***
 
 ## 1.3 Identify the constraints
-1.measurements(size,height,weight)
 
-2.cost of production
+1.Height,breadth and width should not exceed 3 feet.
 
-3.climbing inclinations
+2.The weight of the bot must be minimum 3 kg
 
-4.surface of landing(smooth, rough and sandy)
+3.The cost of production should not exceed 4000 Rs
 
 ***
 
 ## Problem definition version 1.2   
-Design a bot which will work on the principle of gesture detection and reflecting to it. 
-The bot must be non-explosive and non-breakable.the bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered. 
-The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost. 
-The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
+
+Design and build a prototype of gesture controlled missile launcher that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000
 
 ***
 
 ## Problem Definition Version 1.3
 
-Design a bot which will work on the principle of gesture detection and reflecting to it.
-The bot must be non-explosive and non-breakable.
-The bot should climb up and down the inclinations ,it should also be strong enough to hold  OR carry the load offered.
-The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost.
-The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
-The boat must be able to carry at least 4 bullets at a time.
-The bot should produce a beep whenever it came up with obstacle and should hit based on the target and gesture.
-The bot should aim and hit at the target within 30 seconds of gesture detection.
+Design and build a prototype of gesture controlled missile launcher that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000.The bot should be able to launch and hit the target with maximum force and also must beep once it hits the target
 
 
 
