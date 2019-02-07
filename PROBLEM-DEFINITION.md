@@ -81,7 +81,11 @@ SONALI
 
 
 ## Problem Definition version 1.1 
-                Design a bot which will work on the principle of gesture detection and reflecting to it. The bot must be non-explosive and non-breakable. The bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered. The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost.
+                
+Design a bot which will work on the principle of gesture detection and reflecting to it.
+The bot must be non-explosive and non-breakable.
+The bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered.
+The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost.
 
 ***
 
@@ -96,13 +100,24 @@ SONALI
 
 ***
 
-## Problem definition version 1.2
-                Design a bot which will work on the principle of gesture detection and reflecting to it.the hot must be non-explosive and non-breakable.the bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered. the bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost. the cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
+## Problem definition version 1.2   
+Design a bot which will work on the principle of gesture detection and reflecting to it. 
+The hot must be non-explosive and non-breakable.the bot should climb up and down the inclinations ,it should also be strong enough to hold the load offered. 
+The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost. 
+The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
 
 ***
 
 ## Problem Definition Version 1.3
-                   Design a bot which will work on the principle of gesture detection and reflecting to it. The hot must be non-explosive and non-breakable.The bot should climb up and down the inclinations ,it should also be strong enough to hold  OR carry the load offered. The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost. the cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.The boat must be able to carry at least 4 bullets at a time. The bot should produce a beep whenever it came up with obstacle and should hit based on the target and gesture. The bot should aim and hit at the target within 30 seconds of gesture detection.
+
+Design a bot which will work on the principle of gesture detection and reflecting to it.
+The hot must be non-explosive and non-breakable.
+The bot should climb up and down the inclinations ,it should also be strong enough to hold  OR carry the load offered.
+The bot should travel a minimum distance of 10 meters and also it should have a initial designing  cost and low maintenance cost.
+The cost of the bot should not exceed Rs.4000 , the height and width must be 3ft *3ft, and weight must not exceed 3kg, the bot must be able to land on the smooth,rough and sandy surfaces.
+The boat must be able to carry at least 4 bullets at a time.
+The bot should produce a beep whenever it came up with obstacle and should hit based on the target and gesture.
+The bot should aim and hit at the target within 30 seconds of gesture detection.
 
 
 
