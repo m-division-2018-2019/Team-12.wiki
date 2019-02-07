@@ -19,7 +19,7 @@ SONALI
 |1|Whether the machine detects the user's gesture?|objective|
 |2|Whether the bot is self defensive and non breakable (to safeguard itself from enemy attack)?|objective|
 |3|What should be the battery potential of the bot according client's affordability|constraint|
-|4|How does the bot protect it self ?|objective| 
+|4|How do you want the bot protect it self ?|objective| 
 |5|Will the bot withstand vibrations and enemy attack? |constraint|
 |6|What is the estimated cost for manufacturing the bot?|constraint|
 |7|What must be the size and weight of the machine?|constraint|
