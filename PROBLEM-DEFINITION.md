@@ -49,7 +49,7 @@ SONALI
 |1|The bot should detect the user gestures |
 |2|The bot must be self defensive and strong enough to withstand vibrations|
 |3|The bot should bulky so that it can protect itself from the enemy attack|
-|4|The bot must be strong enough to hold the load|
+|4|The bot should hit the target within least time|
 |6|The bot should have minimum initial cost and low maintenance cost|
 
 ## 1.2 Prioritized identified design Objectives
