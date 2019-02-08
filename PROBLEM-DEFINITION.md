@@ -48,7 +48,7 @@ SONALI
 |3|The bot should bulky and strong enough to withstand other's attack|
 |4|The bot should move faster|
 |6|The bot should be able to damage other bots|
-|7| The bot should look aggressive
+|7| The bot should be aggressive|
 
 ## 1.2 Prioritized identified design Objective
 
@@ -78,7 +78,7 @@ SONALI
 
 ## Problem Definition version 1.1 
                 
-Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature.
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and be aggressive in nature.
 
 ## 1.3 Identify the constraints
 
@@ -92,7 +92,7 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 ## Problem definition version 1.2   
 
-Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have newer technique to protect itself and attack.
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and be aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have newer technique to protect itself and attack.
 
 ***
 
