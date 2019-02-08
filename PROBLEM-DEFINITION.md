@@ -20,12 +20,11 @@ SONALI
 |2|Whether the bot is self defensive and non breakable (to safeguard itself from enemy attack)?|objective|
 |3|What should be the battery potential of the bot according client's affordability|constraint|
 |4|How do you want the bot protect it self ?|objective| 
-|5|Will the bot withstand vibrations and enemy attack? |constraint|
-|6|What is the estimated cost for manufacturing the bot?|constraint|
-|7|What must be the size and weight of the machine?|constraint|
-|8|How how do you want the bot to attack?|function|
-|9|Do you want the bot to fight back with the other bot?|function|
-|10|Do you want the bot to be aggressive in nature?|function|
+|5|What is the estimated cost for manufacturing the bot?|constraint|
+|6|What must be the size and weight of the machine?|constraint|
+|7|How how do you want the bot to attack?|function|
+|8|Do you want the bot to fight back with the other bot?|function|
+|9|Do you want the bot to be aggressive in nature?|function|
 
 ## Basic information through basic survey and customer interaction 
 
