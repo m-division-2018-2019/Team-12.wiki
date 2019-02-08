@@ -45,7 +45,7 @@ SONALI
 |------|----------|
 |1|The bot should detect the user gestures |
 |2|The bot must be self defensive and strong enough to withstand other's attack|
-|3|The bot should bulky and strong enough to withstand other's attack|
+|3|The bot should bulky|
 |4|The bot should move faster|
 |6|The bot should be able to damage other bots|
 |7| The bot should be aggressive|
