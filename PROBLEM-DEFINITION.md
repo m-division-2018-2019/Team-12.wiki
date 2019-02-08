@@ -36,7 +36,7 @@ SONALI
 |3|According to the user's requirements|The bot should be able to hit the opponent very hardly|
 |4|By the opinion of designers|The gesture controlled war bot should defend it self from others attack|
 |5|It should be able to take hits and withstand in front of other bot|It must be well built with metal|
-|6|After the survey about gesture control robot as required by the client|The bot should have newer technique to protect it self and attack|
+|6|After the survey about gesture control robot as required by the client|The bot should have modern technique to protect it self and attack|
 
 ## 1.1  The clients objectives
 
@@ -45,10 +45,10 @@ SONALI
 |------|----------|
 |1|The bot should detect the user gestures |
 |2|The bot must be self defensive and strong enough to withstand other's attack|
-|3|The bot should bulky|
+|3|The bot should be bulky|
 |4|The bot should move faster|
-|6|The bot should be able to damage other bots|
-|7| The bot should be aggressive|
+|5|The bot should be able to damage other bots|
+|6|The bot should be aggressive|
 
 ## 1.2 Prioritized identified design Objective
 
@@ -92,13 +92,13 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 ## Problem definition version 1.2   
 
-Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and be aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have newer technique to protect itself and attack.
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and be aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have modern techniques to protect itself and attack.
 
 ***
 
 ## Problem Definition Version 1.3
 
-Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have newer technique to protect itself and attack. The bot must be able attack with some sharp pointed metal objects,it should be aggressive in nature and function while attacking the enemy.
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have modern techniques to protect itself and attack. The bot must be able attack with some sharp pointed metal objects,it should be aggressive in nature and function, while attacking the enemy.
 
 
 
