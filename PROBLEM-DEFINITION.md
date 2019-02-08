@@ -25,7 +25,7 @@ SONALI
 |7|What must be the size and weight of the machine?|constraint|
 |8|How how do you want the bot to attack?|function|
 |9|Do you want the bot to fight back with the other bot?|function|
-|10|Do you want the bot to look aggressive?|function|
+|10|Do you want the bot to be aggressive in nature?|function|
 
 ## Basic information through basic survey and customer interaction 
 
