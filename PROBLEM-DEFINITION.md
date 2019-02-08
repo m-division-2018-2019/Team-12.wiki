@@ -73,7 +73,7 @@ SONALI
 
 4.The bot should move fast .
 
-5. The bot should be aggressive.
+5.The bot should be aggressive.
 
 
 ## Problem Definition version 1.1 
