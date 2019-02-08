@@ -78,28 +78,28 @@ SONALI
 
 ## Problem Definition version 1.1 
                 
-Design and build a prototype of gesture controlled war bot that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it 
-***
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature.
 
 ## 1.3 Identify the constraints
 
 1.Height,breadth and width should not exceed 3 feet.
 
-2.The weight of the bot must be minimum 3 kg
+2.The weight of the bot must not exceed 5 kg
 
-3.The cost of production should not exceed 4000 Rs
+3.The cost of production should not exceed 6000 Rs
 
 ***
 
 ## Problem definition version 1.2   
 
-Design and build a prototype of gesture controlled war bot that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have newer technique to protect itself and attack.
 
 ***
 
 ## Problem Definition Version 1.3
 
-Design and build a prototype of gesture controlled war bot that is self defensive,strong enough to withstand vibrations and bulky which will detect the gesture of the user and react to it.This bot's height,width or breadth should not exceed 3 feet and the weight of the bot should be minimum 3 kg which should also cost less than 4000.The bot should be able to launch and hit the target with maximum force and also must beep once before  hits the target.
+Design and build a prototype of gesture controlled war bot which will detect the user gesture, it must be self defensive and strong enough to withstand others attack,it should be bulky, and should move faster,this bot must be able to damage other bots and look aggressive in nature. The height ,width and length should  not exceed 3 feet respectively. The bot should not cost more than  Rs.6000,the bot should be able to hit the opponent very hardly, it must be built with metal,it should have newer technique to protect itself and attack. The bot must be able attack with some sharp pointed metal objects,it should be aggressive in nature and function while attacking the enemy.
+
 
 
 
