@@ -54,7 +54,7 @@ SONALI
 
 ### Priority Pair-wise Comparison Chart(PCC)
 
-|Sl no.|Objectives|self defensive and strong|detect gesture and move accordingly|Move faster|look aggressive|able to damage other bots|Score|
+|Sl no.|Objectives|self defensive and strong|detect gesture and move accordingly|Move faster|Be aggressive|able to damage other bots|Score|
 |------|----------|-------------------------|-----------------------------------|-----------|---------------|-------------------------|-----|
 |1|Self defensive and strong|******|1|0|1|1|3|
 |2|Detect gesture and move accordingly|1|******|1|1|1|4|
