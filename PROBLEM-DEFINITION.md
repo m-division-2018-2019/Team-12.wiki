@@ -57,10 +57,10 @@ SONALI
 |Sl no.|Objectives|self defensive and strong|detect gesture and move accordingly|Move faster|look aggressive|able to damage other bots|Score|
 |------|----------|-------------------------|-----------------------------------|-----------|---------------|-------------------------|-----|
 |1|Self defensive and strong|******|1|0|1|1|3|
-|2|Detect gesture and move accordingly|1|******|1|1|1|1|
-|3|Move faster|0|0|******|1|1|4|
-|4|Look aggressive|0|0|0|******|1|5|
-|5|Able to damage other bots|0|1|1|1|*******|2|
+|2|Detect gesture and move accordingly|1|******|1|1|1|4|
+|3|Move faster|0|0|******|1|1|2|
+|4|Be aggressive|0|0|0|******|1|1|
+|5|Able to damage other bots|0|1|1|1|*******|3|
 
 
 ## rank of objective 
@@ -73,7 +73,7 @@ SONALI
 
 4.The bot should move fast .
 
-5. The bot should look aggressive.
+5. The bot should be aggressive.
 
 
 ## Problem Definition version 1.1 
