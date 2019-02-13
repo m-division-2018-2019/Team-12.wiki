@@ -6,11 +6,19 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 |Input|Output|
 |-----|------|
-|...|..|
-|.|.|
+|Battery power |Movement of the robot|
+|Gesture of the user |Kinetic energy of the robot|
+|Connections to the robot|Notifications from the robot|
 
 ### Task 2.3 List the functions of system.
 
+|sl no.|function|
+|------|--------|
+|1|Quick response to gestures and move accordingly|
+|2|Defend itself from other attacking robot|
+|3|Attack other robots|
+|4|Notify after any action performed|
+  
 ### Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
