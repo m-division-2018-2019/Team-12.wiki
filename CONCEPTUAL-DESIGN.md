@@ -18,7 +18,12 @@ Design and build a prototype of gesture controlled war bot which will detect the
 |2|Defend itself from other attacking robot|
 |3|Attack other robots|
 |4|Notify after any action performed|
-  
+
+### Functional decomposition
+
+ ![](https://github.com/m-division-2018-2019/Team-12/commit/4dd32eb7a40c46473b5267484dcb0b5f10590d1e?short_path=4314b86#diff-4314b868f4659e797dbede8ccadd650c)
+
+
 ### Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
