@@ -23,7 +23,7 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|Response to gesture|Through radiations|Hand waves|leap motion||
+|Response to gesture|Through radiations|Hand waves|voice control|text control|
 |Defending itself|Metallic mesh|Chopping the enemy robot|Blades over the robot|Blades beside the robot|
 |Attacking other robots|Using sharp metallic pointers|Chopping the enemy robot|Blades over the robot|Blades beside the robot|
 |Notify for each action|Beeping|Display in front of the robot|Notification message in laptop or mobile|1 rotation after each action|
