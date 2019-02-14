@@ -22,6 +22,9 @@ Design and build a prototype of gesture controlled war bot which will detect the
 ### Functional decomposition
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(3).png)
 
+### Glass box representation
+![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(5).png)
+
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
