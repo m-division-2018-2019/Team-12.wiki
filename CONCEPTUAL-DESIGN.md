@@ -22,14 +22,12 @@ Design and build a prototype of gesture controlled war bot which will detect the
 ### Functional decomposition
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(3).png)
 
- ![](https://github.com/m-division-2018-2019/Team-12/commit/4dd32eb7a40c46473b5267484dcb0b5f10590d1e?short_path=4314b86#diff-4314b868f4659e797dbede8ccadd650c)
-
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|Response to gesture|Through radiations|Hand waves|voice control|text control|
-|Defending itself|Metallic mesh|Chopping the enemy robot|Blades over the robot|Blades beside the robot|
-|Attacking other robots|Using sharp metallic pointers|Chopping the enemy robot|Blades over the robot|Blades beside the robot|
-|Notify for each action|Beeping|Display in front of the robot|Notification message in laptop or mobile|1 rotation after each action|
+|Response to gesture|Through radiations|Hand waves|voice control|haptic sensor|
+|Defending itself|Metallic mesh|Chopping the enemy robot|extended rod|slant surface|
+|Attacking other robots|Using sharp metallic pointers|Chopping the enemy robot|Blades over the robot|hammer|
+|Notify for each action|Beeping|Display in front of the robot|Notification message in laptop or mobile|led light|
