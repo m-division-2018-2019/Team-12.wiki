@@ -20,6 +20,7 @@ Design and build a prototype of gesture controlled war bot which will detect the
 |4|Notify after any action performed|
 
 ### Functional decomposition
+![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(3).png)
 
  ![](https://github.com/m-division-2018-2019/Team-12/commit/4dd32eb7a40c46473b5267484dcb0b5f10590d1e?short_path=4314b86#diff-4314b868f4659e797dbede8ccadd650c)
 
