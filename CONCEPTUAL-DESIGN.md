@@ -4,11 +4,7 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 ### Task 2.2:List the inputs and outputs of the system and represent black box model.
 
-|Input|Output|
-|-----|------|
-|electrical energy|mechanical energy|
-|Gesture of the user |Movement of the robot|
-|Chopping blade|attacking other bots|
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/B08B0F4D733648EAA0BD98242D0E83D6.png)
 
 ### Task 2.3 List the functions of system.
 
