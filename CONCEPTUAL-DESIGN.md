@@ -8,7 +8,7 @@ Design and build a prototype of gesture controlled war bot which will detect the
 |-----|------|
 |electrical energy|mechanical energy|
 |Gesture of the user |Movement of the robot|
-|Chopping blade|destroying other bots|
+|Chopping blade|attacking other bots|
 
 ### Task 2.3 List the functions of system.
 
