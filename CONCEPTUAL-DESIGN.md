@@ -10,10 +10,9 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 |sl no.|function|
 |------|--------|
-|1|Quick response to gestures and move accordingly|
-|2|Defend itself from other attacking robot|
-|3|Attack other robots|
-|4|Notify after any action performed|
+|1|Gesture controlled movement.|
+|2|It should defend it self.|
+|3|It should damage other bot.|
 
 ### Functional decomposition
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(3).png)
