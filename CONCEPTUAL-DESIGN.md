@@ -18,13 +18,9 @@ Design and build a prototype of gesture controlled war bot which will detect the
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(3).png)
 
 ### Glass box representation
+
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(14).png)
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
-|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|--------|------|------|------|------|
-|Response to gesture|Through radiations|Hand waves|voice control|haptic sensor|
-|Defending itself|Metallic mesh|Chopping the enemy robot|extended rod|slant surface|
-|Attacking other robots|Using sharp metallic pointers|Chopping the enemy robot|Blades over the robot|hammer|
-|Notify for each action|Beeping|Display in front of the robot|Notification message in laptop or mobile|led light|
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(18).png)
