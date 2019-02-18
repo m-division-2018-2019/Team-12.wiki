@@ -15,7 +15,8 @@ Design and build a prototype of gesture controlled war bot which will detect the
 |3|It should damage other bot.|
 
 ### Functional decomposition
-![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(3).png)
+
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(19).png)
 
 ### Glass box representation
 
