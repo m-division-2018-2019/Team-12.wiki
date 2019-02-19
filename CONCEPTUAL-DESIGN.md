@@ -24,4 +24,4 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
-![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(18).png)
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(20).png)
