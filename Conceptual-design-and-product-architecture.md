@@ -11,7 +11,7 @@
 |sl no.|Objectives|Weightage|
 |------|----------|---------|
 |1|Gesture detection|10|
-|2| Attack other bots|8|
+|2|Attack other bots|8|
 |3|Self defensive|7|
 |4|Speed|9|
 |5|Cost|6|
@@ -33,31 +33,34 @@
 
 ### THE BEST IDEA SELECTED IS DESIGN IDEA 2
 
-### Justification
+### JUSTIFICATION
 
+|Design idea no.| Objective|Score given|Justification|
+|---------------|----------|-----------|-------------|
+|1|gesture detection|||
+|2|damage other bot|||
+|3|self defensive|||
+|4|speed|||
+|5|cost|||
+|6|use of standard parts|||
 |Design idea no.| Objective|Score given|Justification|
 |---------------|----------|-----------|-------------|
 ||gesture detection|||
 ||damage other bot|||
-|1|self defensive|||
+||self defensive|||
 ||speed|||
 ||cost|||
 ||use of standard parts|||
-|||||
+|Design idea no.| Objective|Score given|Justification|
+|---------------|----------|-----------|-------------|
 ||gesture detection|||
 ||damage other bot|||
 ||self defensive|||
 ||speed|||
 ||cost|||
 ||use of standard parts|||
-|||||
-||gesture detection|||
-||damage other bot|||
-||self defensive|||
-||speed|||
-||cost|||
-||use of standard parts|||
-|||||
+|Design idea no.| Objective|Score given|Justification|
+|---------------|----------|-----------|-------------|
 ||gesture detection|||
 ||damage other bot|||
 ||self defensive|||
