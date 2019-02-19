@@ -27,3 +27,8 @@
 |4|speed|9|+|+|+|+|datum|
 |5|cost|6|-|+|+|+|datum|
 |6|use of standard parts|5|--|-|-|+|datum|
+|7|positive score||17|57|40|48|0|
+|8|negative score||20|5|5|9|0|
+|9|total score||-3|52|35|39|0|
+
+### THE BEST IDEA SELECTED IS DESIGN IDEA 2
