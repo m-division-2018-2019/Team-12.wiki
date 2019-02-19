@@ -15,11 +15,8 @@
 |3|Self defensive|7|
 |4|Speed|9|
 |5|Cost|6|
-|6|Use of standard parts|5| 
+|6|Use of standard parts|5|
 
-### Design idea 1
-### Design idea 1
-### Design idea 1
 ### PUGH CHART
   
 |sl no.|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|Design idea 5|
