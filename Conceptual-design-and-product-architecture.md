@@ -32,3 +32,35 @@
 |9|total score||-3|52|35|39|0|
 
 ### THE BEST IDEA SELECTED IS DESIGN IDEA 2
+
+### Justification
+
+|Design idea no.| Objective|Score given|Justification|
+|---------------|----------|-----------|-------------|
+||gesture detection|||
+||damage other bot|||
+|1|self defensive|||
+||speed|||
+||cost|||
+||use of standard parts|||
+|||||
+||gesture detection|||
+||damage other bot|||
+||self defensive|||
+||speed|||
+||cost|||
+||use of standard parts|||
+|||||
+||gesture detection|||
+||damage other bot|||
+||self defensive|||
+||speed|||
+||cost|||
+||use of standard parts|||
+|||||
+||gesture detection|||
+||damage other bot|||
+||self defensive|||
+||speed|||
+||cost|||
+||use of standard parts|||
