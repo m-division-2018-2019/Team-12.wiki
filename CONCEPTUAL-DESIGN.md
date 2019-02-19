@@ -28,6 +28,7 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 
 ## Design 1
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_1.jpg)
 
 ## Design 2
 
