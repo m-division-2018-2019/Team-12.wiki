@@ -1,5 +1,5 @@
 # Conceptual design and product architecture
-### PRIORITIZED OBJECTIVES
+### PRIORITIZED OBJECTIVES:
 1. Gesture detection
 2. Attack other bots
 3. Self defensive
@@ -7,7 +7,7 @@
 5. Cost
 6. Use of standard parts 
 
-### WEIGHTAGE
+### WEIGHTAGE:
 |sl no.|Objectives|Weightage|
 |------|----------|---------|
 |1|Gesture detection|10|
@@ -17,7 +17,7 @@
 |5|Cost|6|
 |6|Use of standard parts|5|
 
-### PUGH CHART
+### PUGH CHART:
   
 |sl no.|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|Design idea 5|
 |------|----------|---------|-------------|-------------|-------------|-------------|-------------|
@@ -31,7 +31,7 @@
 |8|negative score||20|5|5|9|0|
 |9|total score||-3|52|35|39|0|
 
-### THE BEST IDEA SELECTED IS DESIGN IDEA 2
+### THE BEST IDEA SELECTED IS : DESIGN IDEA 2
 
 ### JUSTIFICATION
 
