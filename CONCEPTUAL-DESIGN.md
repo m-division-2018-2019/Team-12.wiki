@@ -28,18 +28,34 @@ Design and build a prototype of gesture controlled war bot which will detect the
 
 
 ## Design 1
+COMPONENTS USED: 
+1.foam spray
+
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_1.jpg)
 
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_2.jpg)
 
 ## Design 2
+COMPONENTS USED: 
+1.swing arm rotator
+2.chopper
+3.extended rod
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_5.jpg)
 
 ## Design 3
+COMPONENTS USED:
+*slant surface
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_6.jpg)
 
 ## Design 4
+COMPONENTS USED: 
+*rotating solid cylinder
+*metallic mesh
+*hammer
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_3.jpg)
 
 ## Design 5
+*metallic mesh
+*chopping blades
+
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/New%20Doc%202019-02-19%2014.51.04_4.jpg)
