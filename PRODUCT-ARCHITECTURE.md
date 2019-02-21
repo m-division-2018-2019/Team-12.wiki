@@ -2,8 +2,8 @@
 ## Identified subsystem list: 
 |Sl.No|sub system name|
 |-----|---------------|
-|01.|Gesture detection unit|
-|02.|Communication unit|
+|01.|controlling unit|
+|02.|movement unit|
 |03.|Attacking unit|
 |04.|Defencing unit|
 
