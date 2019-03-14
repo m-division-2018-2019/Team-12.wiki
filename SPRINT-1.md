@@ -11,8 +11,9 @@
 |02.|wheel|rubber and plastic|diameter of 10 cm|04||movement unit|
 |03.|motor driver|||02||movement unit|
 |04.|chassis|metal|30 * 15* 3 cm|01||movement unit|
-|05.|Node mcu|microcontroller|01|||movement units|
-|06.|cell phone||touch input|01||movement units|
+|05.|Node mcu|microcontroller|01|||movement unit|
+|06.|cell phone||touch input|01||movement unit|
+|07.|3-color jumper wires||2m length|||movement units|
 
 
 
