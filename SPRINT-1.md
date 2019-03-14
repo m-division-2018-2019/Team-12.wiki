@@ -7,7 +7,7 @@
 ### CIRCUIT DIAGRAM:
 
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/MOVEMENT/Screenshot%20(5).png)
-### BILL OF MATERIALS
+### BILL OF MATERIALS:
 |Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|used in subsystem|
 |-----|---------|------------------------------------------|--------------------------|-----------------|---------------------------------|------------------|
 |01.|DC motor||60 rpm|04||movement unit|
