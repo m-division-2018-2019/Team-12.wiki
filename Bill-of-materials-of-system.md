@@ -5,7 +5,7 @@
 |02.|wheel|rubber and plastic|diameter of 10 cm|04||movement unit|
 |03.|motor driver|||02||movement unit|
 |04.|chassis|metal|30 * 15* 3 cm|01||movement unit|
-|05.|Node msu|microcontroller|01|||movement ,communication,attack units|
+|05.|Node mcu|microcontroller|01|||movement ,communication,attack units|
 |06.|cell phone||touch input|01||movement, communication, attack units|
 |07.|Rods|metal|15 cm long and 2 cm thick|06|metal working|defense unit|
 |08.|metal servo||4.7 k torque|02||attack unit|
