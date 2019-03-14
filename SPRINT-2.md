@@ -1,12 +1,16 @@
 # ATTACKING UNIT 
 
-### CIRCUIT DIAGRAM
+### CAD DESIGN: 
+
+### FLOW CHART:
+
+### CIRCUIT DIAGRAM:
 
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/attack%20unit/Screenshot%20(4).png)
-### flow diagram
-![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(29).png)
 
-### BILL OF MATERIALS
+
+### BILL OF MATERIALS:
+
 |Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|used in subsystem|
 |-----|---------|------------------------------------------|--------------------------|-----------------|---------------------------------|------------------|
 |01.|Node mcu|microcontroller|01|||Attack unit|
