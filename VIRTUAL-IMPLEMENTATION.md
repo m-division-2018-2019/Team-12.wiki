@@ -1,14 +1,20 @@
-#### DIVISION OF SYSTEM
+#### DIVISION OF SYSTEM:
+
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/owner%202.png)
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/0wner1.png)
+
 ### CAD DESIGN:
+
 ### FLOW CHART:
+
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/overall%20flowchart.png)
 
 ### CIRCUIT DIAGRAM:
+
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(7).png)
 
 # BILL OF MATERIALS:
+
 |Sl.no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|used in subsystem|
 |-----|---------|------------------------------------------|--------------------------|-----------------|---------------------------------|------------------|
 |01.|DC motor||60 rpm|04||movement unit|
