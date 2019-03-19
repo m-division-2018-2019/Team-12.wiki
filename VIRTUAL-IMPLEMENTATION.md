@@ -4,6 +4,7 @@
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/0wner1.png)
 
 ### CAD DESIGN:
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/gff.png)
 
 ### FLOW CHART:
 
