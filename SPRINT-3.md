@@ -1,6 +1,4 @@
-# COMMUNICATION UNIT 
-
-### CAD DESIGN: 
+# COMMUNICATION UNIT
 
 ### FLOW CHART: 
 ![](https://github.com/m-division-2018-2019/Team-12/blob/master/communication%20flow%20chart.png)
