@@ -1,6 +1,8 @@
 # MOVEMENT UNIT 
-### FABRICATION PLAN 
+### FABRICATION PLAN
+We needed 4 dc motors overall for the movement of the robot in all the directions and had to fix it with the chasis as per we had planned so we drilled holes in clamp to fix the DC motors to chasis and wheels to DC motors 
 ### INTERACTION ASPECT DETAILS
+At the first attempt when we tried to move the robot we had taken the dc motors of different rpm than we required so the robot was not moving properly then we team mates discussed and then came to know the dc motor of correct rpm and fixed it to thr robot 
 ### PROGRAM
 int in1=7;
 
@@ -120,3 +122,4 @@ void loop()
 ### BUILT SUBSYSTEM PHOTO
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT 
+The robot is perfectly moving left ,right  backward, and forward as we wanted it move. We showed the movement unit working to our guide and our guide accepted that the bot was properly working 
