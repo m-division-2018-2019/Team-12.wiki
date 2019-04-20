@@ -21,17 +21,21 @@ void Bladeon()
   digitalWrite(in6,LOW); 
 
 }
+
 void Bladeoff()
 
 {
+
   digitalWrite(in5,LOW);
 
   digitalWrite(in6,LOW);
  
 }
+
 void Hammeron() 
 
 {
+
   digitalWrite(in8,HIGH);
 
   digitalWrite(in7,LOW);
