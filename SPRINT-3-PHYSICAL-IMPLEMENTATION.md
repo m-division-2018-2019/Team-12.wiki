@@ -15,6 +15,7 @@ int in4=10;
 void forward()
 
 {
+
     digitalWrite(in1,HIGH);
 
     digitalWrite(in2,LOW);
@@ -42,6 +43,7 @@ void backward()
 void left()
 
 {
+
     digitalWrite(in1,HIGH);
 
     digitalWrite(in2,LOW);
