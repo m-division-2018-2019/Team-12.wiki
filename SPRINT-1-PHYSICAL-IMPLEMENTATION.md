@@ -5,34 +5,58 @@ The objects we used for attacking unit were hammer and blade though the objects 
 We were not sure of what rpm DC motors to be used so we interacted with our guide and came to know that Johnson motor could be very effective for blades and a DC motor of 60 rpm could be enough for hammer to work properly 
 ### PROGRAM
 int in5=3;
+
 int in6=4;
+
 int in7=26;
+
 int in8=28;
+
 void Bladeon()
+
 {
+
   digitalWrite(in5,HIGH);
+
   digitalWrite(in6,LOW); 
+
 }
 void Bladeoff()
+
 {
   digitalWrite(in5,LOW);
-  digitalWrite(in6,LOW); 
+
+  digitalWrite(in6,LOW);
+ 
 }
-void Hammeron() {
+void Hammeron() 
+
+{
   digitalWrite(in8,HIGH);
+
   digitalWrite(in7,LOW);
+
   delay(500);
+
   digitalWrite(in7,HIGH);
+
   digitalWrite(in8,LOW);
+
   delay(1000);
+
 }
  
 void Hammeroff()
+
 {
   digitalWrite(in8,LOW);
+
   digitalWrite(in7,LOW);
+
 }
+
 void loop()
+
 {
    
     while(Serial.available())
