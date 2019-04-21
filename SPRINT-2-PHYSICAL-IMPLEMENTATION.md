@@ -8,4 +8,4 @@ There was no program required for rods since the defencive part was completely m
 ### BUILT SUBSYSTEM PHOTO
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT 
-Since it was only rod that had to get fixed there was no function performed by it. Hence it was completed as planned 
+Since it was only rod that had to get fixed there was no function performed by it. Hence it was completed as planned .We showed the result of defensive part on april 10 
