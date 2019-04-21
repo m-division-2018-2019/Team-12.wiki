@@ -111,4 +111,4 @@ void loop()
 ### BUILT SUBSYSTEM PHOTO
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT
-The hammer and blade were properly working as planned. We showed the working of hammer and blade for our guide and he agreed to the working of the defensive parts  
+The hammer and blade were properly working as planned. We showed the working of hammer and blade for our guide and he agreed to the working of the defensive parts.We showed the working of the hammer and blade on april 5
