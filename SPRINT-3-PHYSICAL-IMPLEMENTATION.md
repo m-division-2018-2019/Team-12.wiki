@@ -122,4 +122,4 @@ void loop()
 ### BUILT SUBSYSTEM PHOTO
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT 
-The robot is perfectly moving left ,right  backward, and forward as we wanted it move. We showed the movement unit working to our guide and our guide accepted that the bot was properly working 
+The robot is perfectly moving left ,right  backward, and forward as we wanted it move. We showed the movement unit working to our guide and our guide accepted that the bot was properly working.We showed the working of movement part on april 1
