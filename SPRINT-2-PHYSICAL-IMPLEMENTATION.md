@@ -6,6 +6,8 @@ Regarding interaction of rod we team mates interacted with each other as how muc
 ### PROGRAM
 There was no program required for rods since the defencive part was completely mechanical 
 ### BUILT SUBSYSTEM PHOTO
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/IMG-20190420-WA0004.jpg)
+
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT 
 Since it was only rod that had to get fixed there was no function performed by it. Hence it was completed as planned .We showed the result of defensive part on april 10 
