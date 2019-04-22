@@ -113,4 +113,7 @@ void loop()
 
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT
-The hammer and blade were properly working as planned. We showed the working of hammer and blade for our guide and he agreed to the working of the defensive parts.We showed the working of the hammer and blade on april 5
+The hammer and blade were properly working as planned. We showed the working of hammer and blade for our guide and he agreed to the working of the defensive parts.We showed the working of the hammer and blade on april 5.
+
+# BILL OF MATERIAL
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/IMG-20190420-WA0008.jpg)
