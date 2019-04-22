@@ -123,4 +123,7 @@ void loop()
 ![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/IMG-20190420-WA0002.jpg)
 # TESTING PHASE
 ### FUNCTIONALITY TEST REPORT 
-The robot is perfectly moving left ,right  backward, and forward as we wanted it move. We showed the movement unit working to our guide and our guide accepted that the bot was properly working.We showed the working of movement part on april 1
+The robot is perfectly moving left ,right  backward, and forward as we wanted it move. We showed the movement unit working to our guide and our guide accepted that the bot was properly working.We showed the working of movement part on april 1.
+
+# BILL OF MATERIAL
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/IMG-20190420-WA0008.jpg)
