@@ -5,7 +5,7 @@
 
 ### CIRCUIT DIAGRAM:
 
-![](https://github.com/m-division-2018-2019/Team-12/blob/master/Screenshot%20(6).png)
+![](https://raw.githubusercontent.com/m-division-2018-2019/Team-12/master/Screenshot%20(43).png)
 
 ### BILL OF MATERIALS:
 
